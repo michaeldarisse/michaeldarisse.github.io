@@ -12,12 +12,12 @@ sidebar_sort_order: 3
 
 Analysis of Economic Data - Summer 2025 <br>
 <span style="color:gray-6">
-&nbsp;&nbsp;&nbsp;&nbsp;[Student Evaluations - 5/5](https://github.com/michaeldarisse/mdarisse_cv/blob/main/ECO3431-0002.su25ANALYSISECONDATA_MichaelDarisse.pdf)
+&nbsp;&nbsp;&nbsp;&nbsp;[Student Evaluations - 5/5](https://michaeldarisse.github.io/mdarisse_cv/ECO3431-0002.su25ANALYSISECONDATA_MichaelDarisse.pdf)
 </span>
 
 Analysis of Economic Data - Summer 2024 <br>
 <span style="color:gray-6">
-&nbsp;&nbsp;&nbsp;&nbsp;[Student Evaluations - 4.5/5](https://github.com/michaeldarisse/mdarisse_cv/blob/main/ECO3431-0001.su24ANALYSISECONDATA_MichaelDarisse.pdf)
+&nbsp;&nbsp;&nbsp;&nbsp;[Student Evaluations - 4.5/5](https://michaeldarisse.github.io/mdarisse_cv/ECO3431-0001.su24ANALYSISECONDATA_MichaelDarisse.pdf)
 </span>
 
   
