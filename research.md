@@ -47,6 +47,10 @@ sidebar_sort_order: 2
 <span style="color: #487063;">"Longer School Terms and Black Human Capital: Lessons from North Carolina's School Machinery Act"</span> 
 
 
+<span style="color: #487063;">"Changing Peer Composition at Exam Schools: Spillover Effects of Reserving Seats for Economically Disadvantaged Students
+"</span> 
+
+
 #### Publications
 
 [<span style="color: #487063;">"Teaching for Large-Scale Reproducibility Verification"</span>](https://doi.org/10.1080/26939169.2022.2074582) (with [Lars Vilhuber](https://www.vilhuber.com/lars/){:.author-link}, [Hyuk Son](https://hyukhson.github.io){:.author-link}, [Meredith Welch](https://www.meredithswelch.com){:.author-link}, and [David Wasser](https://www.davidnwasser.com){:.author-link}). 2022. *Journal of Statistics and Data Science Education*, 30(3): 274–281.
