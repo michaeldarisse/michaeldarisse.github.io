@@ -46,8 +46,7 @@ sidebar_sort_order: 2
 <span style="color: #487063;">"Longer School Terms and Black Human Capital: Lessons from North Carolina's School Machinery Act"</span> 
 
 
-<span style="color: #487063;">"Changing Peer Composition at Exam Schools: Spillover Effects of Reserving Seats for Economically Disadvantaged Students
-"</span> 
+<span style="color: #487063;">"Changing Peer Composition at Exam Schools: Spillover Effects of Reserving Seats for Economically Disadvantaged Students"</span> 
 
 
 #### Publications
