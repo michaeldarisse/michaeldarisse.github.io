@@ -99,6 +99,25 @@
   color: #FFF7E7;
 }
 
+// Non-clickable status label (e.g. "Under Review") that sits in the
+// paper-badges row. Same padding, border width and font size as the
+// Abstract/PDF buttons so it is the same height, but fully rounded
+// with a light brown fill and dark brown text.
+.status-badge {
+  display: inline-block;
+  vertical-align: top;
+  padding: 0.2em 0.7em;
+  border-radius: 999px;
+  border: 1px solid #D9C2A0;
+  background-color: #EBDCC4;
+  color: #5C3D1E;
+  font-size: 0.65rem;
+  font-weight: 500;
+  line-height: inherit;
+  cursor: default;
+  user-select: none;
+}
+
 // "Quiet" link: blends into surrounding text color instead of the
 // site accent, while staying clickable (e.g. coauthor names)
 .author-link {
